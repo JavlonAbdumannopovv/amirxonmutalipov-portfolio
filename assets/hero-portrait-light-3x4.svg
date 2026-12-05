@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-labelledby="hero-light-3x4-title">
+  <title id="hero-light-3x4-title">Saidamirxon Mutalipov — Designer &amp; IT Specialist</title>
+  <defs>
+    <linearGradient id="bg-light-3x4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F1F8" />
+      <stop offset="55%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#EFEBF6" />
+    </linearGradient>
+    <radialGradient id="glow-light-3x4" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#CEBFF1" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#A99BCB" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-light-3x4" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#E3E2E6" stroke-width="1" stroke-opacity="0.6" />
+    </pattern>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg-light-3x4)" />
+  <rect width="600" height="800" fill="url(#grid-light-3x4)" />
+  <rect width="600" height="800" fill="url(#glow-light-3x4)" />
+
+  <!-- Subtle editorial corner brackets -->
+  <path d="M 44 76 L 44 44 L 76 44" fill="none" stroke="#A99BCB" stroke-width="1.5" />
+  <path d="M 524 44 L 556 44 L 556 76" fill="none" stroke="#A99BCB" stroke-width="1.5" />
+  <path d="M 44 724 L 44 756 L 76 756" fill="none" stroke="#A99BCB" stroke-width="1.5" />
+  <path d="M 524 756 L 556 756 L 556 724" fill="none" stroke="#A99BCB" stroke-width="1.5" />
+
+  <!-- Top editorial tag -->
+  <rect x="206" y="74" width="188" height="30" rx="15" fill="#FFFFFF" stroke="#E3E2E6" stroke-width="1" />
+  <text x="300" y="94" text-anchor="middle" fill="#4C406A" font-family="Raleway, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">PORTFOLIO 2026</text>
+
+  <!-- Central monogram crest -->
+  <circle cx="300" cy="340" r="154" fill="none" stroke="#A99BCB" stroke-width="1.2" stroke-dasharray="6 8" />
+  <circle cx="300" cy="340" r="132" fill="#FFFFFF" stroke="#4C406A" stroke-width="1.5" stroke-opacity="0.45" />
+  <circle cx="300" cy="340" r="118" fill="#F4F1F8" stroke="#E3E2E6" stroke-width="1" />
+
+  <text x="300" y="366" text-anchor="middle" fill="#202124" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="86" font-weight="600" letter-spacing="4">SM</text>
+
+  <!-- Accent dot -->
+  <circle cx="300" cy="432" r="3.5" fill="#4C406A" />
+
+  <!-- Editorial identity footer -->
+  <line x1="160" y1="590" x2="440" y2="590" stroke="#E3E2E6" stroke-width="1.2" />
+  <text x="300" y="642" text-anchor="middle" fill="#202124" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="22" font-weight="600" letter-spacing="2">SAIDAMIRXON MUTALIPOV</text>
+  <text x="300" y="676" text-anchor="middle" fill="#4C406A" font-family="Raleway, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">DESIGNER &amp; IT SPECIALIST</text>
+  <text x="300" y="716" text-anchor="middle" fill="#5E5E62" font-family="Raleway, Segoe UI, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="1.2">Toshkent • Veb-dizayn &amp; Raqamli yechimlar</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="hero-dark-16x9-title">
+  <title id="hero-dark-16x9-title">Saidamirxon Mutalipov — Designer &amp; IT Specialist</title>
+  <defs>
+    <linearGradient id="bg-dark-16x9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1B1E" />
+      <stop offset="55%" stop-color="#24252C" />
+      <stop offset="100%" stop-color="#1E1D27" />
+    </linearGradient>
+    <radialGradient id="glow-dark-16x9" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#A99BCB" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#4C406A" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#1A1B1E" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-dark-16x9" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#49454E" stroke-width="1" stroke-opacity="0.24" />
+    </pattern>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bg-dark-16x9)" />
+  <rect width="960" height="540" fill="url(#grid-dark-16x9)" />
+  <rect width="960" height="540" fill="url(#glow-dark-16x9)" />
+
+  <!-- Subtle corner brackets -->
+  <path d="M 44 74 L 44 44 L 74 44" fill="none" stroke="#49454E" stroke-width="1.5" />
+  <path d="M 886 44 L 916 44 L 916 74" fill="none" stroke="#49454E" stroke-width="1.5" />
+  <path d="M 44 466 L 44 496 L 74 496" fill="none" stroke="#49454E" stroke-width="1.5" />
+  <path d="M 886 496 L 916 496 L 916 466" fill="none" stroke="#49454E" stroke-width="1.5" />
+
+  <!-- Top pill -->
+  <rect x="386" y="48" width="188" height="28" rx="14" fill="#352A52" stroke="#4C406A" stroke-width="1" />
+  <text x="480" y="66" text-anchor="middle" fill="#CEBFF1" font-family="Raleway, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.2">PORTFOLIO 2026</text>
+
+  <!-- Central monogram crest -->
+  <circle cx="480" cy="236" r="120" fill="none" stroke="#49454E" stroke-width="1" stroke-dasharray="6 8" />
+  <circle cx="480" cy="236" r="102" fill="#2A2B33" stroke="#A99BCB" stroke-width="1.5" stroke-opacity="0.65" />
+  <circle cx="480" cy="236" r="90" fill="#202124" stroke="#49454E" stroke-width="1" />
+
+  <text x="480" y="258" text-anchor="middle" fill="#F4F1F8" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="72" font-weight="600" letter-spacing="4">SM</text>
+
+  <!-- Accent dot -->
+  <circle cx="480" cy="308" r="3.5" fill="#A99BCB" />
+
+  <!-- Editorial caption -->
+  <line x1="300" y1="392" x2="660" y2="392" stroke="#49454E" stroke-width="1" />
+  <text x="480" y="434" text-anchor="middle" fill="#F4F1F8" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="24" font-weight="600" letter-spacing="2.2">SAIDAMIRXON MUTALIPOV</text>
+  <text x="480" y="466" text-anchor="middle" fill="#A99BCB" font-family="Raleway, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2">DESIGNER &amp; IT SPECIALIST</text>
+</svg>

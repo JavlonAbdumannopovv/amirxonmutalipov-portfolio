@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="stitch-dark-title">
+  <title id="stitch-dark-title">Veb-dizayn Prototipi — Google Stitch Preview</title>
+  <defs>
+    <linearGradient id="stitch-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A1B1E" />
+      <stop offset="100%" stop-color="#252431" />
+    </linearGradient>
+    <radialGradient id="stitch-glow-dark" cx="72%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#A99BCB" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#1A1B1E" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#stitch-bg-dark)" />
+  <rect width="800" height="450" fill="url(#stitch-glow-dark)" />
+
+  <!-- Browser mockup frame -->
+  <rect x="44" y="34" width="712" height="382" rx="14" fill="#202124" stroke="#49454E" stroke-width="1.5" />
+
+  <!-- Top bar -->
+  <path d="M 44 48 Q 44 34 58 34 L 742 34 Q 756 34 756 48 L 756 76 L 44 76 Z" fill="#2A2B33" />
+  <line x1="44" y1="76" x2="756" y2="76" stroke="#49454E" stroke-width="1" />
+
+  <!-- Window dots -->
+  <circle cx="72" cy="55" r="5" fill="#A99BCB" />
+  <circle cx="90" cy="55" r="5" fill="#49454E" />
+  <circle cx="108" cy="55" r="5" fill="#49454E" />
+
+  <!-- Pill badge in top bar -->
+  <rect x="576" y="43" width="156" height="24" rx="12" fill="#352A52" stroke="#4C406A" stroke-width="1" />
+  <text x="654" y="59" text-anchor="middle" fill="#CEBFF1" font-family="Raleway, Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4">STITCH UI PREVIEW</text>
+
+  <!-- Nav lines -->
+  <rect x="148" y="51" width="64" height="8" rx="4" fill="#F4F1F8" fill-opacity="0.85" />
+  <rect x="330" y="52" width="42" height="6" rx="3" fill="#AEA9B3" fill-opacity="0.6" />
+  <rect x="386" y="52" width="42" height="6" rx="3" fill="#AEA9B3" fill-opacity="0.6" />
+  <rect x="442" y="52" width="42" height="6" rx="3" fill="#AEA9B3" fill-opacity="0.6" />
+
+  <!-- Hero section inside mockup -->
+  <rect x="78" y="108" width="112" height="10" rx="5" fill="#A99BCB" />
+  <rect x="78" y="132" width="276" height="22" rx="6" fill="#F4F1F8" />
+  <rect x="78" y="164" width="224" height="22" rx="6" fill="#F4F1F8" fill-opacity="0.85" />
+  <rect x="78" y="202" width="292" height="10" rx="5" fill="#AEA9B3" fill-opacity="0.55" />
+  <rect x="78" y="220" width="248" height="10" rx="5" fill="#AEA9B3" fill-opacity="0.45" />
+  <rect x="78" y="248" width="128" height="30" rx="7" fill="#A99BCB" />
+  <rect x="218" y="248" width="108" height="30" rx="7" fill="#383943" stroke="#49454E" stroke-width="1" />
+
+  <!-- Right hero visual block inside mockup -->
+  <rect x="424" y="106" width="298" height="174" rx="12" fill="#383943" stroke="#49454E" stroke-width="1.2" />
+  <circle cx="573" cy="176" r="38" fill="#352A52" stroke="#A99BCB" stroke-width="1.5" />
+  <path d="M 556 176 L 568 188 L 592 164" fill="none" stroke="#CEBFF1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="498" y="232" width="150" height="8" rx="4" fill="#CEBFF1" fill-opacity="0.7" />
+  <rect x="524" y="248" width="98" height="6" rx="3" fill="#AEA9B3" fill-opacity="0.5" />
+
+  <!-- 3-card grid preview at bottom -->
+  <rect x="78" y="304" width="202" height="88" rx="10" fill="#383943" stroke="#49454E" stroke-width="1" />
+  <rect x="96" y="322" width="34" height="18" rx="5" fill="#352A52" stroke="#A99BCB" stroke-width="1" />
+  <rect x="96" y="352" width="132" height="10" rx="5" fill="#F4F1F8" fill-opacity="0.85" />
+  <rect x="96" y="370" width="158" height="7" rx="3.5" fill="#AEA9B3" fill-opacity="0.5" />
+
+  <rect x="299" y="304" width="202" height="88" rx="10" fill="#383943" stroke="#A99BCB" stroke-width="1.2" />
+  <rect x="317" y="322" width="34" height="18" rx="5" fill="#A99BCB" />
+  <rect x="317" y="352" width="132" height="10" rx="5" fill="#F4F1F8" fill-opacity="0.9" />
+  <rect x="317" y="370" width="158" height="7" rx="3.5" fill="#AEA9B3" fill-opacity="0.55" />
+
+  <rect x="520" y="304" width="202" height="88" rx="10" fill="#383943" stroke="#49454E" stroke-width="1" />
+  <rect x="538" y="322" width="34" height="18" rx="5" fill="#352A52" stroke="#A99BCB" stroke-width="1" />
+  <rect x="538" y="352" width="132" height="10" rx="5" fill="#F4F1F8" fill-opacity="0.85" />
+  <rect x="538" y="370" width="158" height="7" rx="3.5" fill="#AEA9B3" fill-opacity="0.5" />
+</svg>

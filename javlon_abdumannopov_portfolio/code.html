@@ -1,0 +1,743 @@
+<!DOCTYPE html><html lang="uz" class="scroll-smooth" data-default-theme="dark" data-theme="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saidamirxon Mutalipov — Freelance Designer &amp; IT Specialist</title>
+  <script>(function(){try{var s=localStorage.getItem("portfolio-theme:"+(location.pathname||"/"));if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s);}catch(e){}})();</script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'charcoal': '#202124',
+        'charcoal-deep': '#1A1B1E',
+        'dark-gray': '#383943',
+        'dark-gray-elevated': '#454650',
+        'lavender': '#A99BCB',
+        'lavender-soft': '#CEBFF1',
+        'lavender-tint': '#352A52',
+        'on-lavender': '#1F143C',
+        'soft-white': '#F4F1F8',
+        'pure-white': '#FFFFFF',
+        'muted-text': '#AEA9B3',
+        'light-muted': '#5E5E62',
+        'outline-subtle': '#49454E',
+        'light-outline': '#E3E2E6',
+        'lavender-deep': '#4C406A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+        'marquee-scroll': '36000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'marquee-scroll': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'marquee-scroll': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes techMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .tech-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: techMarquee 36s linear infinite;
+    }
+
+    .tech-marquee-wrapper {
+      -webkit-mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+      mask-image: linear-gradient(to right, transparent, black 4%, black 96%, transparent);
+    }
+
+    .tech-marquee-wrapper:hover .tech-marquee-track {
+      animation-play-state: paused;
+    }
+
+    body .reveal-item {
+      will-change: opacity, transform;
+      transition-property: opacity, transform, border-color, background-color, color;
+      transition-duration: 620ms, 620ms, 180ms, 180ms, 180ms;
+      transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease-out, ease-out, ease-out;
+      transition-delay: var(--reveal-delay, 0ms), var(--reveal-delay, 0ms), 0ms, 0ms, 0ms;
+    }
+
+    body .reveal-item.is-hidden-bottom {
+      opacity: 0;
+      transform: translate3d(0, 24px, 0) scale(0.985);
+      transition-duration: 260ms, 260ms, 180ms, 180ms, 180ms;
+      transition-delay: 0ms, 0ms, 0ms, 0ms, 0ms;
+    }
+
+    body .reveal-item.is-hidden-top {
+      opacity: 0;
+      transform: translate3d(0, -24px, 0) scale(0.985);
+      transition-duration: 260ms, 260ms, 180ms, 180ms, 180ms;
+      transition-delay: 0ms, 0ms, 0ms, 0ms, 0ms;
+    }
+
+    body .reveal-item.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .tech-marquee-track { animation: none; }
+      body .reveal-item,
+      body .reveal-item.is-hidden-bottom,
+      body .reveal-item.is-hidden-top {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      #cursor-smoke-canvas {
+        display: none;
+      }
+    }
+
+    body,
+    body > div,
+    header,
+    main + footer,
+    #mobile-menu {
+      transition: background-color 260ms ease, color 260ms ease, border-color 260ms ease;
+    }
+
+    html[data-theme="light"] .bg-charcoal { background-color: #FFFFFF; }
+    html[data-theme="light"] .bg-charcoal-deep { background-color: #F4F1F8; }
+    html[data-theme="light"] .bg-dark-gray { background-color: #F4F1F8; }
+    html[data-theme="light"] .border-outline-subtle { border-color: #E3E2E6; }
+    html[data-theme="light"] .text-soft-white { color: #202124; }
+    html[data-theme="light"] .hover\:text-soft-white:hover { color: #202124; }
+    html[data-theme="light"] .text-muted-text { color: #5E5E62; }
+    html[data-theme="light"] .text-lavender { color: #4C406A; }
+    html[data-theme="light"] .text-lavender-soft { color: #4C406A; }
+    html[data-theme="light"] .hover\:text-lavender:hover { color: #4C406A; }
+  </style>
+</head>
+<body class="bg-charcoal text-soft-white font-body antialiased overflow-x-clip selection:bg-lavender selection:text-on-lavender">
+  <canvas id="cursor-smoke-canvas" data-smoke-theme="dark" aria-hidden="true" class="pointer-events-none fixed inset-0 z-30 w-full h-full" style="mix-blend-mode: screen;"></canvas>
+  <div class="min-h-screen flex flex-col bg-charcoal text-soft-white" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-charcoal border-b border-outline-subtle">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-page-margin h-16 md:h-20 flex items-center justify-between gap-3 sm:gap-gutter-md">
+        <!-- Text-based Logo -->
+        <a href="#home" aria-label="Saidamirxon Mutalipov" class="font-headline text-title-lg text-soft-white hover:text-lavender transition-colors duration-state-change ease-state-change whitespace-nowrap shrink-0">
+          <span class="md:hidden tracking-wider">SM</span>
+          <span class="hidden md:inline">Amirxon Mutalipov</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 xl:gap-gutter-xl">
+          <a href="#home" data-i18n="navHome" class="font-body text-label-lg text-soft-white hover:text-lavender transition-colors duration-state-change whitespace-nowrap">Bosh sahifa</a>
+          <a href="#projects" data-i18n="navProjects" class="font-body text-label-lg text-muted-text hover:text-lavender transition-colors duration-state-change whitespace-nowrap">Loyihalar</a>
+          <a href="#skills" data-i18n="navSkills" class="font-body text-label-lg text-muted-text hover:text-lavender transition-colors duration-state-change whitespace-nowrap">Texnologiyalar</a>
+          <a href="#services" data-i18n="navServices" class="font-body text-label-lg text-muted-text hover:text-lavender transition-colors duration-state-change whitespace-nowrap">Xizmatlar</a>
+          <a href="#contact" data-i18n="navContact" class="font-body text-label-lg text-muted-text hover:text-lavender transition-colors duration-state-change whitespace-nowrap">Bog‘lanish</a>
+        </nav>
+
+        <!-- Right Controls: Language Switcher, Theme Toggle & Mobile Menu Button -->
+        <div class="flex items-center gap-1.5 sm:gap-gutter-sm shrink-0">
+          <div role="group" aria-label="Language switcher" class="inline-flex items-center bg-dark-gray border border-outline-subtle rounded-DEFAULT p-0.5 sm:p-1">
+            <button type="button" id="lang-uz" data-lang="uz" class="px-2 sm:px-2.5 py-1 rounded-sm font-body text-label-sm bg-lavender text-on-lavender transition-colors duration-state-change">UZ</button>
+            <button type="button" id="lang-ru" data-lang="ru" class="px-2 sm:px-2.5 py-1 rounded-sm font-body text-label-sm text-muted-text hover:text-soft-white transition-colors duration-state-change">RU</button>
+          </div>
+
+          <button type="button" id="theme-toggle" aria-label="Oq fonga o‘tish" aria-pressed="false" title="Oq / Qora fon" class="inline-flex items-center justify-center w-9 h-9 shrink-0 rounded-DEFAULT bg-dark-gray text-soft-white border border-outline-subtle transition-colors duration-state-change ease-state-change hover:border-lavender hover:text-lavender">
+            <span id="theme-toggle-icon" class="material-symbols-outlined text-[19px]" aria-hidden="true">light_mode</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="mobile-menu-toggle" aria-label="Menyuni ochish" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-9 h-9 shrink-0 rounded-DEFAULT bg-dark-gray text-soft-white border border-outline-subtle transition-colors duration-state-change ease-state-change hover:border-lavender hover:text-lavender">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-dark-gray border-t border-outline-subtle px-4 sm:px-page-margin py-4">
+        <nav aria-label="Mobile navigation" class="flex flex-col gap-1">
+          <a href="#home" data-i18n="navHome" class="mobile-nav-link py-2 font-body text-title-md text-soft-white hover:text-lavender transition-colors duration-state-change">Bosh sahifa</a>
+          <a href="#projects" data-i18n="navProjects" class="mobile-nav-link py-2 font-body text-title-md text-muted-text hover:text-lavender transition-colors duration-state-change">Loyihalar</a>
+          <a href="#skills" data-i18n="navSkills" class="mobile-nav-link py-2 font-body text-title-md text-muted-text hover:text-lavender transition-colors duration-state-change">Texnologiyalar</a>
+          <a href="#services" data-i18n="navServices" class="mobile-nav-link py-2 font-body text-title-md text-muted-text hover:text-lavender transition-colors duration-state-change">Xizmatlar</a>
+          <a href="#contact" data-i18n="navContact" class="mobile-nav-link py-2 font-body text-title-md text-muted-text hover:text-lavender transition-colors duration-state-change">Bog‘lanish</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="home" class="max-w-[1200px] mx-auto px-4 sm:px-page-margin py-10 sm:py-16 md:py-24 scroll-mt-16 md:scroll-mt-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl lg:gap-12">
+          <!-- Left Column -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-5 sm:gap-gutter-lg">
+            <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" data-i18n="heroRole" class="font-body text-label-sm text-lavender uppercase tracking-widest">Freelance Designer &amp; IT Specialist</span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-[30px] leading-[38px] sm:text-display-lg-mobile md:text-display-lg text-soft-white text-balance">Saidamirxon Mutalipov</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" data-i18n="heroIntro" class="font-body text-body-md md:text-body-lg text-muted-text max-w-prose text-pretty">Bizneslar va shaxsiy brendlar uchun zamonaviy veb-saytlar, qulay interfeyslar, Telegram botlar hamda professional raqamli yechimlar yarataman.</p>
+
+            <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md w-full sm:w-auto">
+              <!-- COMPONENT: button-primary -->
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-DEFAULT bg-lavender text-on-lavender font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-lavender-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-soft">
+                <span data-design-text-token="label-lg" data-i18n="heroCta">Loyihalarimni ko‘rish</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Editorial Portrait -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="w-full max-w-[300px] sm:max-w-[380px] rounded-xl overflow-hidden bg-dark-gray border border-outline-subtle p-2">
+              <img src="../assets/hero-portrait-dark.svg" data-theme-src-dark="../assets/hero-portrait-dark.svg" data-theme-src-light="../assets/hero-portrait-light-3x4.svg" alt="Saidamirxon Mutalipov — Freelance Designer &amp; IT Specialist" class="w-full aspect-[3/4] object-cover rounded-lg">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Section -->
+      <section id="projects" class="reveal-section max-w-[1200px] mx-auto px-4 sm:px-page-margin py-12 sm:py-16 md:py-20 border-t border-outline-subtle scroll-mt-16 md:scroll-mt-20">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-8 md:mb-12">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" data-i18n="projectsTitle" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Loyihalarim</h2>
+            <p data-design-text-token="body-md" data-i18n="projectsSubtitle" class="font-body text-body-md text-muted-text max-w-prose">Tilda va zamonaviy dizayn vositalari yordamida yaratilgan real veb-saytlar va interfeys namunalari.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-gutter-lg items-stretch">
+          <!-- Project 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-dark-gray border border-outline-subtle rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-lavender group">
+            <div>
+              <div class="overflow-hidden bg-charcoal-deep">
+                <img src="../assets/project-coffee.png" alt="Artisanal Roast — Qahvaxona va nonvoyxona veb-sayti" class="w-full aspect-video object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]">
+              </div>
+              <div class="p-5 sm:p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" data-i18n="proj1Cat" class="font-body text-label-sm text-lavender-soft">Tilda • Veb-sayt</span>
+                <h3 data-design-text-token="title-lg" data-i18n="proj1Title" class="font-body text-title-lg text-soft-white">Artisanal Roast</h3>
+                <p data-design-text-token="body-md" data-i18n="proj1Desc" class="font-body text-body-md text-muted-text text-pretty">Qahvaxona va nonvoyxona uchun Tilda platformasida yaratilgan zamonaviy landing, menyu va onlayn buyurtma berish sayti.</p>
+              </div>
+            </div>
+            <footer class="px-5 pb-5 sm:px-gutter-lg sm:pb-gutter-lg pt-gutter-xs">
+              <a href="https://saidamirxonmutalipov.tilda.ws/coffee" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-lavender-soft font-body text-label-lg hover:text-lavender transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" data-i18n="viewProject">Loyihani ko‘rish</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-dark-gray border border-outline-subtle rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-lavender group">
+            <div>
+              <div class="overflow-hidden bg-charcoal-deep">
+                <img src="../assets/project-fitness.png" alt="Fitness Club — Toshkentdagi fitness markazi veb-sayti" class="w-full aspect-video object-cover object-top transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]">
+              </div>
+              <div class="p-5 sm:p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" data-i18n="proj2Cat" class="font-body text-label-sm text-lavender-soft">Tilda • Veb-sayt</span>
+                <h3 data-design-text-token="title-lg" data-i18n="proj2Title" class="font-body text-title-lg text-soft-white">Fitness Club</h3>
+                <p data-design-text-token="body-md" data-i18n="proj2Desc" class="font-body text-body-md text-muted-text text-pretty">Toshkentdagi zamonaviy fitness markazi uchun kurslar, murabbiylar, a’zolik tariflari va ariza formasi bilan yaratilgan veb-sayt.</p>
+              </div>
+            </div>
+            <footer class="px-5 pb-5 sm:px-gutter-lg sm:pb-gutter-lg pt-gutter-xs">
+              <a href="https://saidamirxonmutalipov.tilda.ws/saiidfitnessclub" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-lavender-soft font-body text-label-lg hover:text-lavender transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" data-i18n="viewProject">Loyihani ko‘rish</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Project 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-dark-gray border border-outline-subtle rounded-lg overflow-hidden flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:border-lavender group">
+            <div>
+              <div class="overflow-hidden bg-charcoal-deep">
+                <img src="../assets/project-stitch-dark.svg" data-theme-src-dark="../assets/project-stitch-dark.svg" data-theme-src-light="../assets/project-stitch-light.svg" alt="Veb-dizayn Prototipi — Google Stitch interfeys maketi" class="w-full aspect-video object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.02]">
+              </div>
+              <div class="p-5 sm:p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" data-i18n="proj3Cat" class="font-body text-label-sm text-lavender-soft">UI/UX Dizayn • Stitch</span>
+                <h3 data-design-text-token="title-lg" data-i18n="proj3Title" class="font-body text-title-lg text-soft-white">Veb-dizayn Prototipi</h3>
+                <p data-design-text-token="body-md" data-i18n="proj3Desc" class="font-body text-body-md text-muted-text text-pretty">Google Stitch platformasida ishlab chiqilgan zamonaviy interfeys maketi va interaktiv ko‘rinish namunasi.</p>
+              </div>
+            </div>
+            <footer class="px-5 pb-5 sm:px-gutter-lg sm:pb-gutter-lg pt-gutter-xs">
+              <a href="https://stitch.google.com/preview/15344813177297623135?node-id=7d14391a441b497e926db0a7ffa550ae" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-lavender-soft font-body text-label-lg hover:text-lavender transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" data-i18n="viewProject">Loyihani ko‘rish</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Technologies & Skills Carousel Section -->
+      <section id="skills" class="reveal-section max-w-[1200px] mx-auto px-4 sm:px-page-margin py-12 sm:py-16 md:py-20 border-t border-outline-subtle scroll-mt-16 md:scroll-mt-20">
+        <div class="flex flex-col gap-gutter-xs mb-7 sm:mb-10">
+          <h2 data-design-text-token="headline-lg" data-i18n="skillsTitle" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Texnologiyalar</h2>
+          <p data-design-text-token="body-md" data-i18n="skillsSubtitle" class="font-body text-body-md text-muted-text max-w-prose">Kundalik ish jarayonida foydalaniladigan zamonaviy dasturlash, dizayn va ofis vositalari.</p>
+        </div>
+
+        <div class="tech-marquee-wrapper w-full overflow-hidden py-2">
+          <div class="tech-marquee-track gap-gutter-md">
+            <!-- Set 1 (11 technologies) -->
+            <div class="flex items-center gap-gutter-md shrink-0">
+              <!-- HTML -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 2l1.6 18.2L12 22l7.4-1.8L21 2H3zm14.1 5.9H8.8l.2 2.3h7.9l-.6 6.7-4.3 1.2-4.3-1.2-.3-3.2h2.2l.2 1.6 2.2.6 2.2-.6.3-2.9H7l-.6-6.7h11.3l-.6 2.2z"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">HTML</span>
+              </div>
+              <!-- CSS -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 2l1.6 18.2L12 22l7.4-1.8L21 2H3zm13.8 5.9l-.3 2.2H9.6l.2 2.2h6.5l-.6 6.6-3.7 1-3.7-1-.3-3h2.2l.1 1.4 1.7.5 1.7-.5.2-2.6H7.6l-.6-6.8h9.8z"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">CSS</span>
+              </div>
+              <!-- JavaScript -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h18v18H3V3zm9.4 13.7c0 1.4-.8 2.1-2 2.1-.9 0-1.5-.4-1.9-1l1.1-.7c.2.4.4.7.8.7.4 0 .7-.2.7-.9v-4.7h1.3v4.5zm4.8 2.1c-1.3 0-2.1-.6-2.5-1.4l1.1-.7c.3.5.7.9 1.4.9.6 0 1-.3 1-.7 0-.5-.4-.7-1.1-1l-.4-.2c-1.1-.5-1.8-1.1-1.8-2.3 0-1.1.9-2 2.2-2 1 0 1.7.3 2.2 1.2l-1.1.7c-.2-.4-.5-.6-1-.6-.5 0-.8.3-.8.6 0 .4.3.6 1 .9l.4.2c1.3.5 2 1.1 2 2.4 0 1.3-1 2-2.6 2z"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">JavaScript</span>
+              </div>
+              <!-- React -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="2.2" fill="currentColor"></circle><ellipse cx="12" cy="12" rx="10" ry="4.2"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"></ellipse></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">React</span>
+              </div>
+              <!-- TypeScript -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 3h18v18H3V3zm8.2 9.4h2.1V11H7.5v1.4h2.1v6.1h1.6v-6.1zm6.9 6.2c1.4 0 2.3-.7 2.3-1.9 0-1.1-.6-1.6-1.9-2.1l-.5-.2c-.6-.2-.9-.4-.9-.8 0-.3.3-.6.8-.6.5 0 .8.2 1.1.6l1-.8c-.5-.7-1.2-1.1-2.1-1.1-1.3 0-2.2.8-2.2 1.9 0 1.1.7 1.6 1.8 2l.5.2c.7.3 1 .5 1 .9 0 .4-.4.7-1 .7-.6 0-1.1-.3-1.4-.8l-1.1.7c.4.9 1.3 1.3 2.6 1.3z"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">TypeScript</span>
+              </div>
+              <!-- Next.js -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9 15V9l7 8.5M15 9v3.5"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">Next.js</span>
+              </div>
+              <!-- Tailwind CSS -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 6c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C15.6 7.2 14.5 6 12 6zM7 12c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C10.6 13.2 9.5 12 7 12z"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">Tailwind CSS</span>
+              </div>
+              <!-- Figma -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 4h3v5H9a2.5 2.5 0 0 1 0-5zM12 4h3a2.5 2.5 0 0 1 0 5h-3V4zM9 9h3v5H9a2.5 2.5 0 0 1 0-5zM12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM9 14h3v2.5a2.5 2.5 0 1 1-3-2.5z"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">Figma</span>
+              </div>
+              <!-- Tilda -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 9.5c1-1 2.2-1 3.5 0s2.5 1 3.5 0M12 10.5V17"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">Tilda</span>
+              </div>
+              <!-- Microsoft Word -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M7.5 9l1.5 6 3-4.5 3 4.5 1.5-6"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">Microsoft Word</span>
+              </div>
+              <!-- Microsoft Excel -->
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path></svg>
+                <span data-design-text-token="title-md" class="font-body text-title-md text-soft-white whitespace-nowrap">Microsoft Excel</span>
+              </div>
+            </div>
+
+            <!-- Set 2 (duplicate for seamless loop) -->
+            <div class="flex items-center gap-gutter-md shrink-0" aria-hidden="true">
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2l1.6 18.2L12 22l7.4-1.8L21 2H3zm14.1 5.9H8.8l.2 2.3h7.9l-.6 6.7-4.3 1.2-4.3-1.2-.3-3.2h2.2l.2 1.6 2.2.6 2.2-.6.3-2.9H7l-.6-6.7h11.3l-.6 2.2z"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">HTML</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3 2l1.6 18.2L12 22l7.4-1.8L21 2H3zm13.8 5.9l-.3 2.2H9.6l.2 2.2h6.5l-.6 6.6-3.7 1-3.7-1-.3-3h2.2l.1 1.4 1.7.5 1.7-.5.2-2.6H7.6l-.6-6.8h9.8z"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">CSS</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v18H3V3zm9.4 13.7c0 1.4-.8 2.1-2 2.1-.9 0-1.5-.4-1.9-1l1.1-.7c.2.4.4.7.8.7.4 0 .7-.2.7-.9v-4.7h1.3v4.5zm4.8 2.1c-1.3 0-2.1-.6-2.5-1.4l1.1-.7c.3.5.7.9 1.4.9.6 0 1-.3 1-.7 0-.5-.4-.7-1.1-1l-.4-.2c-1.1-.5-1.8-1.1-1.8-2.3 0-1.1.9-2 2.2-2 1 0 1.7.3 2.2 1.2l-1.1.7c-.2-.4-.5-.6-1-.6-.5 0-.8.3-.8.6 0 .4.3.6 1 .9l.4.2c1.3.5 2 1.1 2 2.4 0 1.3-1 2-2.6 2z"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">JavaScript</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="2.2" fill="currentColor"></circle><ellipse cx="12" cy="12" rx="10" ry="4.2"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"></ellipse></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">React</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h18v18H3V3zm8.2 9.4h2.1V11H7.5v1.4h2.1v6.1h1.6v-6.1zm6.9 6.2c1.4 0 2.3-.7 2.3-1.9 0-1.1-.6-1.6-1.9-2.1l-.5-.2c-.6-.2-.9-.4-.9-.8 0-.3.3-.6.8-.6.5 0 .8.2 1.1.6l1-.8c-.5-.7-1.2-1.1-2.1-1.1-1.3 0-2.2.8-2.2 1.9 0 1.1.7 1.6 1.8 2l.5.2c.7.3 1 .5 1 .9 0 .4-.4.7-1 .7-.6 0-1.1-.3-1.4-.8l-1.1.7c.4.9 1.3 1.3 2.6 1.3z"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">TypeScript</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><path d="M9 15V9l7 8.5M15 9v3.5"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">Next.js</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 6c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C15.6 7.2 14.5 6 12 6zM7 12c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C10.6 13.2 9.5 12 7 12z"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">Tailwind CSS</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 4h3v5H9a2.5 2.5 0 0 1 0-5zM12 4h3a2.5 2.5 0 0 1 0 5h-3V4zM9 9h3v5H9a2.5 2.5 0 0 1 0-5zM12 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM9 14h3v2.5a2.5 2.5 0 1 1-3-2.5z"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">Figma</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 9.5c1-1 2.2-1 3.5 0s2.5 1 3.5 0M12 10.5V17"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">Tilda</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M7.5 9l1.5 6 3-4.5 3 4.5 1.5-6"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">Microsoft Word</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm px-4 py-2.5 sm:px-5 sm:py-3.5 rounded-lg bg-dark-gray border border-outline-subtle shrink-0">
+                <svg class="w-5 h-5 text-lavender shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path></svg>
+                <span class="font-body text-title-md text-soft-white whitespace-nowrap">Microsoft Excel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="reveal-section max-w-[1200px] mx-auto px-4 sm:px-page-margin py-12 sm:py-16 md:py-20 border-t border-outline-subtle scroll-mt-16 md:scroll-mt-20">
+        <div class="flex flex-col gap-gutter-xs mb-8 md:mb-12">
+          <h2 data-design-text-token="headline-lg" data-i18n="servicesTitle" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Xizmatlarim</h2>
+          <p data-design-text-token="body-md" data-i18n="servicesSubtitle" class="font-body text-body-md text-muted-text max-w-prose">Har bir loyiha va vazifa uchun aniqlik, tartib va yuqori sifatga asoslangan raqamli xizmatlar.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-gutter-lg items-stretch">
+          <!-- Service 1: Website Development -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-gray border border-outline-subtle rounded-lg p-5 sm:p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-lavender">
+            <div class="w-11 h-11 rounded-DEFAULT bg-charcoal border border-outline-subtle flex items-center justify-center text-lavender">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">language</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" data-i18n="srv1Title" class="font-body text-title-lg text-soft-white">Veb-saytlar yaratish</h3>
+              <p data-design-text-token="body-md" data-i18n="srv1Desc" class="font-body text-body-md text-muted-text text-pretty">Landing sahifalar, biznes veb-saytlar va shaxsiy portfolio saytlarini zamonaviy dizayn bilan ishlab chiqish.</p>
+            </div>
+          </article>
+
+          <!-- Service 2: Microsoft Word Services -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-gray border border-outline-subtle rounded-lg p-5 sm:p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-lavender">
+            <div class="w-11 h-11 rounded-DEFAULT bg-charcoal border border-outline-subtle flex items-center justify-center text-lavender">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">description</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" data-i18n="srv2Title" class="font-body text-title-lg text-soft-white">Microsoft Word xizmatlari</h3>
+              <p data-design-text-token="body-md" data-i18n="srv2Desc" class="font-body text-body-md text-muted-text text-pretty">Hujjatlarni tartibga solish, rasmiy xatlar va professional hujjatlarni standart asosida tayyorlash.</p>
+            </div>
+          </article>
+
+          <!-- Service 3: Microsoft Excel Services -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-gray border border-outline-subtle rounded-lg p-5 sm:p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-lavender">
+            <div class="w-11 h-11 rounded-DEFAULT bg-charcoal border border-outline-subtle flex items-center justify-center text-lavender">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">table_chart</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" data-i18n="srv3Title" class="font-body text-title-lg text-soft-white">Microsoft Excel xizmatlari</h3>
+              <p data-design-text-token="body-md" data-i18n="srv3Desc" class="font-body text-body-md text-muted-text text-pretty">Hisobotlar, murakkab jadvallar, formulalar va ma’lumotlarni tizimli tashkil etish.</p>
+            </div>
+          </article>
+
+          <!-- Service 4: Presentation Design -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-gray border border-outline-subtle rounded-lg p-5 sm:p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-lavender">
+            <div class="w-11 h-11 rounded-DEFAULT bg-charcoal border border-outline-subtle flex items-center justify-center text-lavender">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">co_present</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" data-i18n="srv4Title" class="font-body text-title-lg text-soft-white">Taqdimotlar dizayni</h3>
+              <p data-design-text-token="body-md" data-i18n="srv4Desc" class="font-body text-body-md text-muted-text text-pretty">PowerPoint taqdimotlari hamda biznes va ta’lim uchun professional slaydlar dizayni.</p>
+            </div>
+          </article>
+
+          <!-- Service 5: Telegram Bots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-gray border border-outline-subtle rounded-lg p-5 sm:p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-lavender">
+            <div class="w-11 h-11 rounded-DEFAULT bg-charcoal border border-outline-subtle flex items-center justify-center text-lavender">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">smart_toy</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" data-i18n="srv5Title" class="font-body text-title-lg text-soft-white">Telegram botlar</h3>
+              <p data-design-text-token="body-md" data-i18n="srv5Desc" class="font-body text-body-md text-muted-text text-pretty">Oddiy va qulay Telegram botlar hamda biznes jarayonlarini avtomatlashtirish yechimlari.</p>
+            </div>
+          </article>
+
+          <!-- Service 6: Computer & Digital Services -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-dark-gray border border-outline-subtle rounded-lg p-5 sm:p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-lavender">
+            <div class="w-11 h-11 rounded-DEFAULT bg-charcoal border border-outline-subtle flex items-center justify-center text-lavender">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">computer</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" data-i18n="srv6Title" class="font-body text-title-lg text-soft-white">Kompyuter va raqamli xizmatlar</h3>
+              <p data-design-text-token="body-md" data-i18n="srv6Desc" class="font-body text-body-md text-muted-text text-pretty">Umumiy kompyuter yordami, dasturiy ta’minot sozlamalari va turli raqamli vazifalar.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact & Social Media Section (No Form) -->
+      <section id="contact" class="reveal-section max-w-[1200px] mx-auto px-4 sm:px-page-margin py-12 sm:py-16 md:py-24 border-t border-outline-subtle scroll-mt-16 md:scroll-mt-20">
+        <div class="bg-dark-gray border border-outline-subtle rounded-xl p-5 sm:p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 items-center gap-6 sm:gap-gutter-xl">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-lg" data-i18n="contactTitle" class="font-headline text-headline-lg-mobile md:text-headline-lg text-soft-white">Bog‘lanish</h2>
+            <p data-design-text-token="body-lg" data-i18n="contactSubtitle" class="font-body text-body-md md:text-body-lg text-muted-text max-w-prose text-pretty">Yangi loyiha, hamkorlik yoki raqamli xizmatlar bo‘yicha maslahat olish uchun menga Telegram yoki Instagram orqali murojaat qilishingiz mumkin.</p>
+          </div>
+
+          <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3 sm:gap-gutter-md lg:items-end">
+            <!-- Telegram Button -->
+            <a href="https://t.me/mutalipovw" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:flex-1 lg:flex-none lg:w-72 inline-flex items-center justify-between gap-gutter-md px-4 sm:px-gutter-lg py-3.5 rounded-DEFAULT bg-lavender text-on-lavender font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-lavender-soft">
+              <span class="inline-flex items-center gap-gutter-sm">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.37-.48 1.03-.74 4.04-1.76 6.73-2.92 8.08-3.48 3.85-1.6 4.65-1.88 5.17-1.89.11 0 .37.03.54.17.14.12.18.28.2.45-.01.06-.01.24-.02.37z"></path></svg>
+                <span class="flex flex-col items-start leading-tight">
+                  <span data-design-text-token="label-lg">Telegram</span>
+                  <span class="text-[12px] font-medium opacity-80">@mutalipovw</span>
+                </span>
+              </span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <!-- Instagram Button -->
+            <a href="https://www.instagram.com/mutalipov_.s?lqvp=MXZqbWduc2VodW0wbw==" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full sm:flex-1 lg:flex-none lg:w-72 inline-flex items-center justify-between gap-gutter-md px-4 sm:px-gutter-lg py-3.5 rounded-DEFAULT bg-charcoal text-soft-white border border-outline-subtle font-body text-label-lg transition-colors duration-state-change ease-state-change hover:border-lavender hover:text-lavender">
+              <span class="inline-flex items-center gap-gutter-sm">
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>
+                <span class="flex flex-col items-start leading-tight">
+                  <span data-design-text-token="label-lg">Instagram</span>
+                  <span class="text-[12px] font-medium text-muted-text">@mutalipov_.s</span>
+                </span>
+              </span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-outline-subtle bg-charcoal">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-page-margin py-8 sm:py-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-soft-white">Saidamirxon Mutalipov</span>
+          <p data-design-text-token="body-sm" data-i18n="footerTagline" class="font-body text-body-sm text-muted-text">Freelance Designer &amp; IT Specialist — raqamli sifat va aniqlik.</p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-gutter-md sm:gap-gutter-xl">
+          <div class="flex items-center gap-gutter-lg">
+            <a href="https://t.me/mutalipovw" target="_blank" rel="noopener noreferrer" class="font-body text-label-lg text-muted-text hover:text-lavender transition-colors duration-state-change">Telegram</a>
+            <a href="https://www.instagram.com/mutalipov_.s?lqvp=MXZqbWduc2VodW0wbw==" target="_blank" rel="noopener noreferrer" class="font-body text-label-lg text-muted-text hover:text-lavender transition-colors duration-state-change">Instagram</a>
+          </div>
+          <p data-design-text-token="body-sm" data-i18n="footerCopy" class="font-body text-body-sm text-muted-text">© 2026 Saidamirxon Mutalipov. Barcha huquqlar himoyalangan.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var translations = {
+        uz: {
+          navHome: "Bosh sahifa",
+          navProjects: "Loyihalar",
+          navSkills: "Texnologiyalar",
+          navServices: "Xizmatlar",
+          navContact: "Bog‘lanish",
+          heroRole: "Freelance Designer & IT Specialist",
+          heroIntro: "Bizneslar va shaxsiy brendlar uchun zamonaviy veb-saytlar, qulay interfeyslar, Telegram botlar hamda professional raqamli yechimlar yarataman.",
+          heroCta: "Loyihalarimni ko‘rish",
+          projectsTitle: "Loyihalarim",
+          projectsSubtitle: "Tilda va zamonaviy dizayn vositalari yordamida yaratilgan real veb-saytlar va interfeys namunalari.",
+          viewProject: "Loyihani ko‘rish",
+          proj1Cat: "Tilda • Veb-sayt",
+          proj1Title: "Artisanal Roast",
+          proj1Desc: "Qahvaxona va nonvoyxona uchun Tilda platformasida yaratilgan zamonaviy landing, menyu va onlayn buyurtma berish sayti.",
+          proj2Cat: "Tilda • Veb-sayt",
+          proj2Title: "Fitness Club",
+          proj2Desc: "Toshkentdagi zamonaviy fitness markazi uchun kurslar, murabbiylar, a’zolik tariflari va ariza formasi bilan yaratilgan veb-sayt.",
+          proj3Cat: "UI/UX Dizayn • Stitch",
+          proj3Title: "Veb-dizayn Prototipi",
+          proj3Desc: "Google Stitch platformasida ishlab chiqilgan zamonaviy interfeys maketi va interaktiv ko‘rinish namunasi.",
+          skillsTitle: "Texnologiyalar",
+          skillsSubtitle: "Kundalik ish jarayonida foydalaniladigan zamonaviy dasturlash, dizayn va ofis vositalari.",
+          servicesTitle: "Xizmatlarim",
+          servicesSubtitle: "Har bir loyiha va vazifa uchun aniqlik, tartib va yuqori sifatga asoslangan raqamli xizmatlar.",
+          srv1Title: "Veb-saytlar yaratish",
+          srv1Desc: "Landing sahifalar, biznes veb-saytlar va shaxsiy portfolio saytlarini zamonaviy dizayn bilan ishlab chiqish.",
+          srv2Title: "Microsoft Word xizmatlari",
+          srv2Desc: "Hujjatlarni tartibga solish, rasmiy xatlar va professional hujjatlarni standart asosida tayyorlash.",
+          srv3Title: "Microsoft Excel xizmatlari",
+          srv3Desc: "Hisobotlar, murakkab jadvallar, formulalar va ma’lumotlarni tizimli tashkil etish.",
+          srv4Title: "Taqdimotlar dizayni",
+          srv4Desc: "PowerPoint taqdimotlari hamda biznes va ta’lim uchun professional slaydlar dizayni.",
+          srv5Title: "Telegram botlar",
+          srv5Desc: "Oddiy va qulay Telegram botlar hamda biznes jarayonlarini avtomatlashtirish yechimlari.",
+          srv6Title: "Kompyuter va raqamli xizmatlar",
+          srv6Desc: "Umumiy kompyuter yordami, dasturiy ta’minot sozlamalari va turli raqamli vazifalar.",
+          contactTitle: "Bog‘lanish",
+          contactSubtitle: "Yangi loyiha, hamkorlik yoki raqamli xizmatlar bo‘yicha maslahat olish uchun menga Telegram yoki Instagram orqali murojaat qilishingiz mumkin.",
+          footerTagline: "Freelance Designer & IT Specialist — raqamli sifat va aniqlik.",
+          footerCopy: "© 2026 Saidamirxon Mutalipov. Barcha huquqlar himoyalangan."
+        },
+        ru: {
+          navHome: "Главная",
+          navProjects: "Проекты",
+          navSkills: "Технологии",
+          navServices: "Услуги",
+          navContact: "Контакты",
+          heroRole: "Фриланс-дизайнер и IT-специалист",
+          heroIntro: "Создаю современные веб-сайты, продуманные интерфейсы, Telegram-боты и надёжные цифровые решения для бизнеса и личных брендов.",
+          heroCta: "Смотреть проекты",
+          projectsTitle: "Мои проекты",
+          projectsSubtitle: "Реальные веб-сайты и образцы интерфейсов, созданные на Tilda и с помощью современных инструментов дизайна.",
+          viewProject: "Открыть проект",
+          proj1Cat: "Tilda • Веб-сайт",
+          proj1Title: "Artisanal Roast",
+          proj1Desc: "Современный лендинг для кофейни и пекарни на Tilda с меню, отзывами, галереей и формой онлайн-заказа.",
+          proj2Cat: "Tilda • Веб-сайт",
+          proj2Title: "Fitness Club",
+          proj2Desc: "Промо-сайт для современного фитнес-центра в Ташкенте с курсами, тренерами, тарифами и формой записи.",
+          proj3Cat: "UI/UX Дизайн • Stitch",
+          proj3Title: "Веб-дизайн прототип",
+          proj3Desc: "Современный макет интерфейса и интерактивный прототип, разработанный на платформе Google Stitch.",
+          skillsTitle: "Технологии",
+          skillsSubtitle: "Инструменты разработки, дизайна и офисной автоматизации, которые я использую в работе.",
+          servicesTitle: "Мои услуги",
+          servicesSubtitle: "Цифровые услуги с фокусом на точность, аккуратную структуру и стабильный результат.",
+          srv1Title: "Разработка сайтов",
+          srv1Desc: "Создание лендингов, корпоративных сайтов и персональных портфолио с современным дизайном.",
+          srv2Title: "Услуги Microsoft Word",
+          srv2Desc: "Форматирование документов, оформление отчётов и профессиональная подготовка текстовых материалов.",
+          srv3Title: "Услуги Microsoft Excel",
+          srv3Desc: "Подготовка отчётов, сложных таблиц, формул и системная организация данных.",
+          srv4Title: "Дизайн презентаций",
+          srv4Desc: "Разработка презентаций в PowerPoint и профессиональное оформление деловых слайдов.",
+          srv5Title: "Telegram-боты",
+          srv5Desc: "Простые и надёжные Telegram-боты, а также решения для автоматизации бизнес-процессов.",
+          srv6Title: "Компьютерные и цифровые услуги",
+          srv6Desc: "Общая компьютерная помощь, настройка программ и решение различных цифровых задач.",
+          contactTitle: "Контакты",
+          contactSubtitle: "Чтобы обсудить новый проект, сотрудничество или задать вопрос по услугам, напишите мне в Telegram или Instagram.",
+          footerTagline: "Фриланс-дизайнер и IT-специалист — качество и точность в деталях.",
+          footerCopy: "© 2026 Saidamirxon Mutalipov. Все права защищены."
+        }
+      };
+
+      var btnUz = document.getElementById("lang-uz");
+      var btnRu = document.getElementById("lang-ru");
+
+      function setLanguage(lang) {
+        var dict = translations[lang] || translations.uz;
+        document.documentElement.lang = lang;
+
+        var nodes = document.querySelectorAll("[data-i18n]");
+        for (var i = 0; i < nodes.length; i++) {
+          var key = nodes[i].getAttribute("data-i18n");
+          if (dict[key]) {
+            nodes[i].textContent = dict[key];
+          }
+        }
+
+        if (lang === "ru") {
+          btnRu.className = "px-2 sm:px-2.5 py-1 rounded-sm font-body text-label-sm bg-lavender text-on-lavender transition-colors duration-state-change";
+          btnUz.className = "px-2 sm:px-2.5 py-1 rounded-sm font-body text-label-sm text-muted-text hover:text-soft-white transition-colors duration-state-change";
+        } else {
+          btnUz.className = "px-2 sm:px-2.5 py-1 rounded-sm font-body text-label-sm bg-lavender text-on-lavender transition-colors duration-state-change";
+          btnRu.className = "px-2 sm:px-2.5 py-1 rounded-sm font-body text-label-sm text-muted-text hover:text-soft-white transition-colors duration-state-change";
+        }
+      }
+
+      if (btnUz && btnRu) {
+        btnUz.addEventListener("click", function () { setLanguage("uz"); });
+        btnRu.addEventListener("click", function () { setLanguage("ru"); });
+      }
+
+      // Mobile menu toggle
+      var menuToggle = document.getElementById("mobile-menu-toggle");
+      var mobileMenu = document.getElementById("mobile-menu");
+      var menuIcon = document.getElementById("mobile-menu-icon");
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener("click", function () {
+          var isHidden = mobileMenu.classList.contains("hidden");
+          if (isHidden) {
+            mobileMenu.classList.remove("hidden");
+            menuToggle.setAttribute("aria-expanded", "true");
+            if (menuIcon) { menuIcon.textContent = "close"; }
+          } else {
+            mobileMenu.classList.add("hidden");
+            menuToggle.setAttribute("aria-expanded", "false");
+            if (menuIcon) { menuIcon.textContent = "menu"; }
+          }
+        });
+
+        var mobileLinks = document.querySelectorAll(".mobile-nav-link");
+        for (var j = 0; j < mobileLinks.length; j++) {
+          mobileLinks[j].addEventListener("click", function () {
+            mobileMenu.classList.add("hidden");
+            menuToggle.setAttribute("aria-expanded", "false");
+            if (menuIcon) { menuIcon.textContent = "menu"; }
+          });
+        }
+      }
+
+    })();
+  </script>
+  <script src="../assets/effects.js" defer></script>
+</body></html>
